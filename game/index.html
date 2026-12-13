@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Emberlight Maze</title>
+    <link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+    <div id="gameContainer">
+        <div id="hud">
+            <div class="hud-item">Level: <span id="valLevel">1</span></div>
+            <div class="hud-item">Time: <span id="valTime">00:00.0</span></div>
+            <div class="hud-item">Steps: <span id="valSteps">0</span></div>
+            <div class="hud-item">Shards: <span id="valShards">0/3</span></div>
+            <div class="hud-item">Hearts: <span id="valHearts">❤️❤️❤️</span></div>
+            <div class="hud-item">Score: <span id="valScore">0</span></div>
+            <div class="hud-item">Flame</div><div id="flameBar"><div id="flameFill"></div></div>
+        </div>
+
+        <canvas id="gameCanvas" width="960" height="640"></canvas>
+        <canvas id="minimapCanvas" width="190" height="140"></canvas>
+
+        <div id="titleOverlay" class="overlay">
+            <h1>EMBERLIGHT MAZE</h1>
+            <p>You are the lantern keeper. The labyrinth is dark.</p>
+            <p>Collect all <strong>Ember Shards</strong> to unlock the gate.</p>
+            <p>Your flame drains as you walk. Refill at <strong>Braziers</strong>.</p>
+            <div class="controls">
+                <p>Arrows / WASD - Move</p>
+                <p>Mouse Click - Pathfind</p>
+                <p>P / Esc - Pause | M - Mute | R - Restart</p>
+                <p>H - Field Guide &amp; Achievements</p>
+            </div>
+            <button id="startBtn">LIGHT THE LANTERN</button>
+        </div>
+
+        <div id="winOverlay" class="overlay" style="display:none">
+            <h1>LEVEL COMPLETE</h1>
+            <p id="winStats"></p>
+            <button id="nextBtn">DESCEND DEEPER</button>
+        </div>
+
+        <div id="deadOverlay" class="overlay" style="display:none">
+            <h1>THE LIGHT FADES...</h1>
+            <p>Final Score: <span id="finalScore">0</span></p>
+            <button id="retryBtn">TRY AGAIN</button>
+        </div>
+    </div>
+    <script type="module" src="src/main.js"></script>
+</body>
+</html>
