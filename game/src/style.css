@@ -1,0 +1,213 @@
+/**
+ * Emberlight Maze - Styles
+ */
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #000;
+    color: #eee;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+#gameContainer {
+    position: relative;
+    width: 960px;
+    height: 640px;
+    background: #050505;
+    box-shadow: 0 0 50px rgba(255, 150, 0, 0.1);
+    border: 2px solid #111;
+}
+
+#hud {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 40px;
+    background: rgba(0, 0, 0, 0.8);
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    box-sizing: border-box;
+    z-index: 10;
+    font-size: 14px;
+    border-bottom: 1px solid #222;
+}
+
+.hud-item {
+    margin-right: 30px;
+}
+
+#flameBar {
+    width: 150px;
+    height: 10px;
+    background: #222;
+    margin-left: auto;
+    border-radius: 5px;
+    overflow: hidden;
+    border: 1px solid #444;
+}
+
+#flameFill {
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(90deg, #ff5500, #ffaa00);
+    transition: width 0.2s;
+}
+
+#gameCanvas {
+    display: block;
+}
+
+#minimapCanvas {
+    position: absolute;
+    top: 50px;
+    right: 10px;
+    border: 1px solid #46538a; border-radius: 6px;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 5;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(4, 6, 14, 0.72);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    z-index: 20;
+}
+
+.overlay h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+    color: #ff9900;
+    text-shadow: 0 0 20px rgba(255, 150, 0, 0.5);
+    letter-spacing: 4px;
+}
+
+.overlay p {
+    font-size: 18px;
+    max-width: 600px;
+    margin: 10px 0;
+}
+
+.controls {
+    margin: 20px 0;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 8px;
+    font-size: 14px !important;
+}
+
+button {
+    background: #ff9900;
+    color: #000;
+    border: none;
+    padding: 15px 40px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    border-radius: 4px;
+    transition: all 0.2s;
+}
+
+button:hover {
+    background: #ffaa00;
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(255, 150, 0, 0.3);
+}
+
+#valTime, #valScore {
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    color: #00ffee;
+}
+
+#valHearts {
+    font-size: 18px;
+}
+
+/* Help overlay and achievement toasts (help.js) */
+.help-overlay {
+  z-index: 40;
+}
+.help-panel {
+  max-width: 520px;
+  max-height: 88%;
+  overflow-y: auto;
+  padding: 20px 28px 24px;
+  border: 1px solid rgba(255, 190, 90, 0.45);
+  border-radius: 12px;
+  background: rgba(16, 12, 24, 0.94);
+  color: #f3e7cf;
+  text-align: left;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
+}
+.help-panel h2 {
+  margin: 0 0 6px;
+  text-align: center;
+  letter-spacing: 2px;
+  color: #ffbe5a;
+}
+.help-panel h3 {
+  margin: 14px 0 4px;
+  font-size: 15px;
+  letter-spacing: 1px;
+  color: #ffd98a;
+}
+.help-list {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 14px;
+  line-height: 1.55;
+}
+.help-panel button {
+  display: block;
+  margin: 18px auto 0;
+}
+.toast-stack {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  z-index: 50;
+  pointer-events: none;
+}
+.achievement-toast {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 190px;
+  padding: 10px 14px;
+  border: 1px solid rgba(255, 190, 90, 0.6);
+  border-radius: 10px;
+  background: rgba(24, 17, 8, 0.92);
+  color: #ffe9bd;
+  font-size: 13px;
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+.achievement-toast.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+.achievement-toast strong {
+  color: #ffbe5a;
+  letter-spacing: 0.5px;
+}
