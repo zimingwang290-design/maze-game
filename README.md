@@ -1,8 +1,8 @@
 # Emberlight Maze
 
-![make.fun](https://make.fun/badge/best-maze-game-20261212-1200.svg)
-![rank](https://make.fun/badge/best-maze-game-20261212-1200/zimingwang290-design/maze-game/rank.svg)
-![reward](https://make.fun/badge/best-maze-game-20261212-1200/zimingwang290-design/maze-game/reward.svg)
+[![make.fun · best-maze-game-20261212-1200](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![rank](https://make.fun/badge/best-maze-game-20261212-1200/zimingwang290-design/maze-game/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![reward](https://make.fun/badge/best-maze-game-20261212-1200/zimingwang290-design/maze-game/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
 
 **Emberlight Maze** is an original offline browser game where you play as a lantern keeper lost in a dark stone labyrinth. Your goal is to collect all ember shards to unlock the gate and descend deeper into the maze.
 
